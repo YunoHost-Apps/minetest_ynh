@@ -7,7 +7,7 @@ name = "Luanti"
 description.en = "Voxel game engine and game. Need a client to connect to the server"
 description.fr = "Moteur de jeu de type « bac à sable ». Nécessite un client pour se connecter au serveur"
 
-version = "5.18.0~ynh1"
+version = "5.18.1~ynh1"
 
 maintainers = []
 
@@ -68,8 +68,8 @@ default = true
 [resources.sources]
 
 [resources.sources.main]
-url = "https://github.com/luanti-org/luanti/archive/refs/tags/5.18.0.tar.gz"
-sha256 = "384f1eafeb2bbb769eeb5b20cea35396daccd04b13df22344573100f3e8d3ccd"
+url = "https://github.com/luanti-org/luanti/archive/refs/tags/5.18.1.tar.gz"
+sha256 = "bb471ca0499e890efa482b37dd6d7f81e4c212927fd3939a598831ba50368b62"
 autoupdate.strategy = "latest_github_release"
 
 [resources.sources.minetest_game]
